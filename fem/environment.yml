@@ -1,0 +1,19 @@
+# Pinned FEniCSx stack (the versions the regression anchors were
+# computed with, macOS arm64). Build strings are left free so the file
+# also resolves on linux-64; bit-exact anchors are not expected across
+# operating systems or BLAS builds.
+name: fem-basic
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - fenics-dolfinx=0.11.0
+  - petsc=3.25.3=real_*
+  - petsc4py=3.25.3
+  - mpich=5.0.1
+  - mpi4py=4.1.2
+  - numpy=2.5.1
+  - scipy=1.18.0
+  - python-gmsh=4.15.2
+  - scifem=0.20.2
+  - adios2=2.12.1

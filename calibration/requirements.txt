@@ -1,0 +1,10 @@
+# Versions of the environment the code and its tests were run with (Python 3.13.13)
+pymc==6.0.1
+pytensor==3.0.5
+arviz==1.1.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+matplotlib==3.10.9
+numba==0.65.1
+xarray==2026.4.0
