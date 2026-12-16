@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ALCOAT corrosion model: basic version"
+abstract: >-
+  A finite element model of a water film or a sessile droplet on a metal
+  surface (Nernst-Planck transport, electrode kinetics, one mixed potential)
+  with numerical checks, a literature example on zinc and AA1050 aluminium and
+  a first-year damage law; and a Bayesian fit of polarisation curves to
+  electrode-kinetic laws with a synthetic example.
+authors:
+  - family-names: Piccardo
+    given-names: Stefano
+    orcid: "https://orcid.org/0009-0004-1069-1068"
+    affiliation: "RMIT Europe"
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/stefanopiccardo/alcoat-corrosion-model"
+keywords:
+  - atmospheric corrosion
+  - finite element method
+  - Nernst-Planck
+  - Bayesian calibration
+  - FEniCSx
