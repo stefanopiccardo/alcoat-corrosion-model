@@ -1,5 +1,7 @@
 # ALCOAT corrosion model: basic version
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25278563.svg)](https://doi.org/10.5281/zenodo.25278563)
+
 Two codes for modelling the atmospheric corrosion of metals under thin
 layers of salt water, developed at RMIT Europe:
 
@@ -19,6 +21,11 @@ with the parameters fitted in the project, will follow together with
 the journal papers that report them.
 
 Each folder has its own README with installation, tests and examples.
+
+## How to cite
+
+Piccardo, S. (2026). ALCOAT corrosion model: basic version (v1.0.0).
+Zenodo. https://doi.org/10.5281/zenodo.25278563
 
 ## Funding and licence
 
