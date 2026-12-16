@@ -25,4 +25,4 @@ Each folder has its own README with installation, tests and examples.
 This work was funded by the EU Research Fund for Coal and Steel, project
 ALCOAT (grant 101112544).
 
-Licence: to be confirmed by RMIT (not yet licensed for reuse).
+Licence: MIT (see LICENSE).
